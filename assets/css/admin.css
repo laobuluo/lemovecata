@@ -1,0 +1,142 @@
+.lemovecata-container {
+    margin: 20px 0;
+}
+
+.lemovecata-filters {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.lemovecata-posts-container {
+    margin-bottom: 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.lemovecata-loading {
+    padding: 20px;
+    text-align: center;
+}
+
+.lemovecata-loading .spinner {
+    float: none;
+    margin: 0 10px 0 0;
+}
+
+.lemovecata-target {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+}
+
+#lemovecata-progress {
+    margin: 20px 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.progress-bar {
+    height: 20px;
+    background-color: #f0f0f1;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: #2271b1;
+    width: 0;
+    transition: width 0.3s ease-in-out;
+}
+
+.progress-text {
+    text-align: center;
+    color: #50575e;
+}
+
+.lemovecata-logs {
+    margin: 20px 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.lemovecata-logs h2 {
+    margin-top: 0;
+}
+
+/* 响应式布局 */
+@media screen and (max-width: 782px) {
+    .lemovecata-filters,
+    .lemovecata-target {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .lemovecata-filters input,
+    .lemovecata-filters select,
+    .lemovecata-target select {
+        width: 100%;
+    }
+}
+
+#lemovecata-search {
+    min-width: 200px;
+}
+
+#lemovecata-category-filter,
+#lemovecata-target-category {
+    min-width: 150px;
+}
+
+.lemovecata-filters select {
+    margin-right: 10px;
+}
+
+.wp-list-table .check-column {
+    width: 2.2em;
+}
+
+.tablenav-pages {
+    margin-top: 1em;
+}
+
+.tablenav-pages .page-numbers {
+    padding: 3px 8px;
+    margin-right: 5px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    background: #f7f7f7;
+}
+
+.tablenav-pages .page-numbers.current {
+    background: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+.lemovecata-keep-original {
+    margin: 0 15px;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.lemovecata-keep-original input[type="checkbox"] {
+    margin-right: 5px;
+}
