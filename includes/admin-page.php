@@ -59,7 +59,7 @@ function lemovecata_admin_page(): void {
     ?>
     <div class="wrap">
         <h1><?php echo esc_html(get_admin_page_title()); ?></h1>
-        <p>批量转移文章分类设置界面。<a href="https://www.lezaiyun.com/921.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>
+        <p>批量转移文章分类设置界面。<a href="https://www.laojiang.me/7219.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>
         <div class="lemovecata-container">
             <!-- AJAX 表单 -->
             <form id="lemovecata-ajax-form" style="display: none;">
